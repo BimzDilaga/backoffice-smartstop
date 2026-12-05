@@ -16,6 +16,9 @@ coverage/
 /public/build/
 /public/hot
 /storage/framework/cache/
+/storage/app/
+/database/*.sqlite
+/database/*.sqlite-*
 /.aistudio/
 /public/assets/aistudio/
 
