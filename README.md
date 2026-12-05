@@ -54,6 +54,8 @@ Script setup membuat direktori runtime dan `.env` dari `.env.example` jika belum
 
 ### 3. Konfigurasi database
 
+Untuk memakai struktur dan data operasional dari snapshot terbaru, ikuti [panduan impor database](database/README.md) dan gunakan file [`database/db_smartstop_recovery.sql`](database/db_smartstop_recovery.sql). Snapshot publik memakai identitas contoh dan tidak menyertakan transaksi maupun dokumen pribadi. Pilih salah satu cara: impor snapshot ke database kosong, atau buat struktur baru melalui migrasi seperti langkah berikut.
+
 Buat database kosong melalui MySQL/phpMyAdmin:
 
 ```sql
