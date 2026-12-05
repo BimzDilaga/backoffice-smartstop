@@ -8,13 +8,15 @@ Repository kelompok: **[BimzDilaga/backoffice-smartstop](https://github.com/Bimz
 
 | No. absen | Nama lengkap | Peran |
 | --- | --- | --- |
-| 08 | Bima Arya Dilaga | Frontend |
+| 08 | Bima Arya Dilaga | Frontend & Referensi Desain UI/UX |
 | 21 | Ogi Revianto | Hustler |
 | 24 | Prawira Ichsan Bagus Badrika | UI/UX |
 | 28 | Razzan Yafi Muhammad | Backend |
 | 31 | Syauqi Aqshal Hibrizi | Fullstack / Project Manager |
 
 Frontend menangani tampilan dan interaksi pengguna; UI/UX merancang alur dan desain; backend menangani API, database, autentikasi, dan transaksi; fullstack/project manager mengoordinasikan pengembangan dan integrasi; hustler menangani kebutuhan produk dan materi presentasi.
+
+Selain mengerjakan frontend, Bima Arya Dilaga menyediakan referensi halaman dan desain sebagai acuan bagi tim UI/UX.
 
 ## Teknologi
 
